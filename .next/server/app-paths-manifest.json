@@ -1,0 +1,6 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/weather-single-agent/page": "app/weather-single-agent/page.js",
+  "/api/weather-multi-agent/route": "app/api/weather-multi-agent/route.js",
+  "/weather-multi-agent/page": "app/weather-multi-agent/page.js"
+}
